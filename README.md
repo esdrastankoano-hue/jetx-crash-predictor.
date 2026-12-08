@@ -1,5 +1,3 @@
-# jetx-crash-predictor.
-Application Android JetX
 
 plugins {
     id 'com.android.application'
